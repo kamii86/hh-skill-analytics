@@ -1,0 +1,5 @@
+Topic: vacancies.20261206T21463353325	TopicId: FZLng7BvS8W_41nM6sQ6lw	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: vacancies.20261206T21463353325	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+Topic: answers.20261206T21463353325	TopicId: kWt4pht0SSWe-vR0CI5wNQ	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: answers.20261206T21463353325	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
