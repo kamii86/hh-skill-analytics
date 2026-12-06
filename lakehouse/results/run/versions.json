@@ -1,0 +1,881 @@
+{
+  "summary": [
+    {
+      "stack_size": 1,
+      "stacks": 383,
+      "with_median_hw3": 4,
+      "with_median_current": 10,
+      "new_medians": 6,
+      "changed_counts": 0,
+      "changed_existing_medians": 0
+    },
+    {
+      "stack_size": 2,
+      "stacks": 3674,
+      "with_median_hw3": 0,
+      "with_median_current": 9,
+      "new_medians": 9,
+      "changed_counts": 0,
+      "changed_existing_medians": 0
+    },
+    {
+      "stack_size": 3,
+      "stacks": 16440,
+      "with_median_hw3": 0,
+      "with_median_current": 1,
+      "new_medians": 1,
+      "changed_counts": 0,
+      "changed_existing_medians": 0
+    }
+  ],
+  "new_medians": [
+    {
+      "stack_size": 1,
+      "stack": [
+        "kotlin"
+      ],
+      "salary_count": 22,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "java"
+      ],
+      "salary_count": 19,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "ооп"
+      ],
+      "salary_count": 17,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "flutter"
+      ],
+      "salary_count": 15,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "dart"
+      ],
+      "salary_count": 12,
+      "median_net_rub": 78300.0
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "android sdk"
+      ],
+      "salary_count": 11,
+      "median_net_rub": 130500.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "ios",
+        "swift"
+      ],
+      "salary_count": 28,
+      "median_net_rub": 115275.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "android",
+        "java"
+      ],
+      "salary_count": 16,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "android",
+        "kotlin"
+      ],
+      "salary_count": 16,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "git",
+        "ios"
+      ],
+      "salary_count": 15,
+      "median_net_rub": 87000.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "dart",
+        "flutter"
+      ],
+      "salary_count": 12,
+      "median_net_rub": 78300.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "git",
+        "swift"
+      ],
+      "salary_count": 12,
+      "median_net_rub": 110925.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "java",
+        "kotlin"
+      ],
+      "salary_count": 12,
+      "median_net_rub": 84825.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "android",
+        "git"
+      ],
+      "salary_count": 10,
+      "median_net_rub": 78300.0
+    },
+    {
+      "stack_size": 2,
+      "stack": [
+        "ios",
+        "ооп"
+      ],
+      "salary_count": 10,
+      "median_net_rub": 89175.0
+    },
+    {
+      "stack_size": 3,
+      "stack": [
+        "git",
+        "ios",
+        "swift"
+      ],
+      "salary_count": 11,
+      "median_net_rub": 91350.0
+    }
+  ],
+  "top10": {
+    "1": {
+      "hw3": [
+        {
+          "stack_size": 1,
+          "stack": [
+            "ios"
+          ],
+          "vacancy_count": 106,
+          "salary_count": 35,
+          "median_net_rub": 91350.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "git"
+          ],
+          "vacancy_count": 104,
+          "salary_count": 30,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "swift"
+          ],
+          "vacancy_count": 94,
+          "salary_count": 31,
+          "median_net_rub": 121800.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "android"
+          ],
+          "vacancy_count": 89,
+          "salary_count": 32,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "kotlin"
+          ],
+          "vacancy_count": 78,
+          "salary_count": 22,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "ооп"
+          ],
+          "vacancy_count": 56,
+          "salary_count": 17,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "java"
+          ],
+          "vacancy_count": 51,
+          "salary_count": 19,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "android sdk"
+          ],
+          "vacancy_count": 38,
+          "salary_count": 11,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "flutter"
+          ],
+          "vacancy_count": 34,
+          "salary_count": 15,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "objective-c"
+          ],
+          "vacancy_count": 28,
+          "salary_count": 9,
+          "median_net_rub": null
+        }
+      ],
+      "current": [
+        {
+          "stack_size": 1,
+          "stack": [
+            "ios"
+          ],
+          "vacancy_count": 106,
+          "salary_count": 35,
+          "median_net_rub": 91350.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "git"
+          ],
+          "vacancy_count": 104,
+          "salary_count": 30,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "swift"
+          ],
+          "vacancy_count": 94,
+          "salary_count": 31,
+          "median_net_rub": 121800.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "android"
+          ],
+          "vacancy_count": 89,
+          "salary_count": 32,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "kotlin"
+          ],
+          "vacancy_count": 78,
+          "salary_count": 22,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "ооп"
+          ],
+          "vacancy_count": 56,
+          "salary_count": 17,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "java"
+          ],
+          "vacancy_count": 51,
+          "salary_count": 19,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "android sdk"
+          ],
+          "vacancy_count": 38,
+          "salary_count": 11,
+          "median_net_rub": 130500.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "flutter"
+          ],
+          "vacancy_count": 34,
+          "salary_count": 15,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 1,
+          "stack": [
+            "objective-c"
+          ],
+          "vacancy_count": 28,
+          "salary_count": 9,
+          "median_net_rub": null
+        }
+      ]
+    },
+    "2": {
+      "hw3": [
+        {
+          "stack_size": 2,
+          "stack": [
+            "ios",
+            "swift"
+          ],
+          "vacancy_count": 70,
+          "salary_count": 28,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "ios"
+          ],
+          "vacancy_count": 52,
+          "salary_count": 15,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "kotlin"
+          ],
+          "vacancy_count": 49,
+          "salary_count": 16,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "swift"
+          ],
+          "vacancy_count": 41,
+          "salary_count": 12,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 38,
+          "salary_count": 12,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "git"
+          ],
+          "vacancy_count": 37,
+          "salary_count": 10,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "ооп"
+          ],
+          "vacancy_count": 36,
+          "salary_count": 9,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "java"
+          ],
+          "vacancy_count": 33,
+          "salary_count": 16,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android sdk",
+            "kotlin"
+          ],
+          "vacancy_count": 28,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "android sdk"
+          ],
+          "vacancy_count": 26,
+          "salary_count": 9,
+          "median_net_rub": null
+        }
+      ],
+      "current": [
+        {
+          "stack_size": 2,
+          "stack": [
+            "ios",
+            "swift"
+          ],
+          "vacancy_count": 70,
+          "salary_count": 28,
+          "median_net_rub": 115275.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "ios"
+          ],
+          "vacancy_count": 52,
+          "salary_count": 15,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "kotlin"
+          ],
+          "vacancy_count": 49,
+          "salary_count": 16,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "swift"
+          ],
+          "vacancy_count": 41,
+          "salary_count": 12,
+          "median_net_rub": 110925.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 38,
+          "salary_count": 12,
+          "median_net_rub": 84825.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "git"
+          ],
+          "vacancy_count": 37,
+          "salary_count": 10,
+          "median_net_rub": 78300.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "git",
+            "ооп"
+          ],
+          "vacancy_count": 36,
+          "salary_count": 9,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "java"
+          ],
+          "vacancy_count": 33,
+          "salary_count": 16,
+          "median_net_rub": 87000.0
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android sdk",
+            "kotlin"
+          ],
+          "vacancy_count": 28,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 2,
+          "stack": [
+            "android",
+            "android sdk"
+          ],
+          "vacancy_count": 26,
+          "salary_count": 9,
+          "median_net_rub": null
+        }
+      ]
+    },
+    "3": {
+      "hw3": [
+        {
+          "stack_size": 3,
+          "stack": [
+            "git",
+            "ios",
+            "swift"
+          ],
+          "vacancy_count": 30,
+          "salary_count": 11,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 23,
+          "salary_count": 9,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "android sdk",
+            "kotlin"
+          ],
+          "vacancy_count": 20,
+          "salary_count": 7,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android sdk",
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 20,
+          "salary_count": 6,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "git",
+            "ios"
+          ],
+          "vacancy_count": 19,
+          "salary_count": 4,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "flutter",
+            "ios"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 4,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "git",
+            "ios",
+            "ооп"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 6,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "ios",
+            "objective-c",
+            "swift"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "ios",
+            "swift",
+            "ооп"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "android sdk",
+            "java"
+          ],
+          "vacancy_count": 17,
+          "salary_count": 7,
+          "median_net_rub": null
+        }
+      ],
+      "current": [
+        {
+          "stack_size": 3,
+          "stack": [
+            "git",
+            "ios",
+            "swift"
+          ],
+          "vacancy_count": 30,
+          "salary_count": 11,
+          "median_net_rub": 91350.0
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 23,
+          "salary_count": 9,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "android sdk",
+            "kotlin"
+          ],
+          "vacancy_count": 20,
+          "salary_count": 7,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android sdk",
+            "java",
+            "kotlin"
+          ],
+          "vacancy_count": 20,
+          "salary_count": 6,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "git",
+            "ios"
+          ],
+          "vacancy_count": 19,
+          "salary_count": 4,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "flutter",
+            "ios"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 4,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "git",
+            "ios",
+            "ооп"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 6,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "ios",
+            "objective-c",
+            "swift"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "ios",
+            "swift",
+            "ооп"
+          ],
+          "vacancy_count": 18,
+          "salary_count": 8,
+          "median_net_rub": null
+        },
+        {
+          "stack_size": 3,
+          "stack": [
+            "android",
+            "android sdk",
+            "java"
+          ],
+          "vacancy_count": 17,
+          "salary_count": 7,
+          "median_net_rub": null
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "made_current_at": "2026-12-06 23:32:37.394000",
+      "snapshot_id": 6158757843164344552,
+      "parent_id": null,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-06 23:32:37.611000",
+      "snapshot_id": 111841632926552362,
+      "parent_id": 6158757843164344552,
+      "is_current_ancestor": true
+    }
+  ],
+  "snapshots": [
+    {
+      "committed_at": "2026-12-06 23:32:37.394000",
+      "snapshot_id": 6158757843164344552,
+      "parent_id": null,
+      "operation": "append",
+      "manifest_list": "file:/private/tmp/hh-lakehouse-20261206-232939/warehouse/gold/skill_stacks/metadata/snap-6158757843164344552-1-c556d970-90d6-48dc-837d-b71ff5968d51.avro",
+      "summary": {
+        "engine-version": "3.5.6",
+        "added-data-files": "12",
+        "total-equality-deletes": "0",
+        "app-id": "local-1796589025171",
+        "added-records": "20497",
+        "total-records": "20497",
+        "spark.app.id": "local-1796589025171",
+        "changed-partition-count": "1",
+        "engine-name": "spark",
+        "total-position-deletes": "0",
+        "added-files-size": "148694",
+        "total-delete-files": "0",
+        "iceberg-version": "Apache Iceberg 1.9.2 (commit 071d5606bc6199a0be9b3f274ec7fbf111d88821)",
+        "total-files-size": "148694",
+        "total-data-files": "12"
+      }
+    },
+    {
+      "committed_at": "2026-12-06 23:32:37.611000",
+      "snapshot_id": 111841632926552362,
+      "parent_id": 6158757843164344552,
+      "operation": "overwrite",
+      "manifest_list": "file:/private/tmp/hh-lakehouse-20261206-232939/warehouse/gold/skill_stacks/metadata/snap-111841632926552362-1-79157012-e27d-4c93-be11-d025a13a5b2d.avro",
+      "summary": {
+        "engine-version": "3.5.6",
+        "added-data-files": "12",
+        "total-equality-deletes": "0",
+        "app-id": "local-1796589025171",
+        "added-records": "20497",
+        "deleted-data-files": "12",
+        "deleted-records": "20497",
+        "total-records": "20497",
+        "spark.app.id": "local-1796589025171",
+        "removed-files-size": "148694",
+        "changed-partition-count": "1",
+        "engine-name": "spark",
+        "total-position-deletes": "0",
+        "added-files-size": "149302",
+        "total-delete-files": "0",
+        "iceberg-version": "Apache Iceberg 1.9.2 (commit 071d5606bc6199a0be9b3f274ec7fbf111d88821)",
+        "total-files-size": "149302",
+        "total-data-files": "12"
+      }
+    }
+  ],
+  "refs": [
+    {
+      "name": "hw3",
+      "type": "TAG",
+      "snapshot_id": 6158757843164344552,
+      "max_reference_age_in_ms": null,
+      "min_snapshots_to_keep": null,
+      "max_snapshot_age_in_ms": null
+    },
+    {
+      "name": "main",
+      "type": "BRANCH",
+      "snapshot_id": 111841632926552362,
+      "max_reference_age_in_ms": null,
+      "min_snapshots_to_keep": null,
+      "max_snapshot_age_in_ms": null
+    }
+  ],
+  "pyiceberg_snapshots": [
+    6158757843164344552,
+    111841632926552362
+  ]
+}

@@ -32,3 +32,4 @@ results/audit/
 
 # Archives
 *.zip
+!lakehouse/results/run/silver_gold.zip
