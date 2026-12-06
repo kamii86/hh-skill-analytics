@@ -1,0 +1,69 @@
+skill_1,skill_2,skill_3,n,combo_median
+git,ios,swift,11,100000
+android,java,kotlin,9,80000
+ios,objective-c,swift,8,115000.0
+ios,swift,ооп,8,130000.0
+android,android sdk,java,7,140000
+android,android sdk,kotlin,7,140000
+dart,flutter,git,7,60000
+android sdk,java,kotlin,6,120000.0
+git,ios,ооп,6,90000.0
+ios,swift,xcode,6,135000.0
+ios,swift,мобильные приложения,6,135000.0
+android,android studio,kotlin,5,60000
+ios,objective-c,xcode,5,130000
+ios,xcode,мобильные приложения,5,140000
+objective-c,swift,xcode,5,130000
+swift,xcode,мобильные приложения,5,140000
+android,android studio,java,4,100000.0
+android,dart,flutter,4,65000.0
+android,dart,ios,4,65000.0
+android,flutter,ios,4,65000.0
+android,git,ios,4,55000.0
+android,git,java,4,55000.0
+dart,flutter,ios,4,65000.0
+git,ios,xcode,4,115000.0
+git,ios,мобильные приложения,4,115000.0
+git,swift,мобильные приложения,4,115000.0
+git,swift,ооп,4,130000.0
+ios,objective-c,мобильные приложения,4,135000.0
+ios,solid,swift,4,180000.0
+objective-c,swift,мобильные приложения,4,135000.0
+objective-c,xcode,мобильные приложения,4,135000.0
+android,android sdk,android studio,3,100000
+android,dart,git,3,50000
+android,dart,rest api,3,80000
+android,flutter,git,3,50000
+android,flutter,rest api,3,80000
+android,git,kotlin,3,60000
+android,ios,rest api,3,80000
+android,java,ооп,3,70000
+android,kotlin,mvvm,3,200000
+android,kotlin,ооп,3,70000
+android sdk,android studio,java,3,100000
+android studio,java,kotlin,3,100000
+dart,flutter,rest api,3,80000
+dart,flutter,мобильные приложения,3,50000
+dart,git,ios,3,50000
+dart,ios,rest api,3,80000
+flutter,git,ios,3,50000
+flutter,ios,rest api,3,80000
+git,ios,rest api,3,200000
+git,ios,удаленная работа,3,180000
+git,objective-c,swift,3,100000
+git,swift,swiftui,3,180000
+git,swift,xcode,3,130000
+git,swift,удаленная работа,3,180000
+git,xcode,мобильные приложения,3,130000
+git,xcode,ооп,3,100000
+ios,mvc,swift,3,140000
+ios,objective-c,ооп,3,100000
+ios,solid,ооп,3,180000
+ios,swift,swiftui,3,180000
+ios,swift,uikit,3,180000
+ios,swift,websocket,3,180000
+ios,swift,удаленная работа,3,180000
+ios,xcode,ооп,3,100000
+java,kotlin,ооп,3,70000
+objective-c,swift,ооп,3,100000
+solid,swift,ооп,3,180000

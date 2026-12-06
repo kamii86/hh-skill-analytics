@@ -1,0 +1,2 @@
+%4|1796593601.042|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker 127.0.0.1:19092/1: Broker: Coordinator load in progress: retrying
+{"at": "2026-12-06T21:46:41.581697+00:00", "event": "produced", "rows": 150}
