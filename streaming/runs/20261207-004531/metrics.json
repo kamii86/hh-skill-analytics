@@ -1,0 +1,30 @@
+{
+  "vacancies_topic": "vacancies.20261206T21463353325",
+  "answers_topic": "answers.20261206T21463353325",
+  "decision_group": "hh-decision-20261206T21463353325",
+  "sink_group": "hh-iceberg-20261206T21463353325",
+  "pause_seconds": 123.390568,
+  "wall_time_seconds": 280.351476,
+  "active_time_seconds": 156.960908,
+  "rate_per_minute_active": 57.33911783945593,
+  "rate_per_minute_total": 32.10255971686056,
+  "stopped_offset": 75,
+  "offset_after_pause": 75,
+  "first_offset_after_restart": 75,
+  "first_vacancy_after_restart": 81651216,
+  "end_offset": 150,
+  "final_group_lag": 0,
+  "broker_lag_at_stop": 75,
+  "final_sink_group": {
+    "offset": 299,
+    "end": 300,
+    "lag": 1
+  },
+  "result": {
+    "sent": 150,
+    "iceberg_rows": 150,
+    "missing": [],
+    "unexpected": [],
+    "duplicates": []
+  }
+}

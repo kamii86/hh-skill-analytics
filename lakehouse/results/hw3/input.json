@@ -1,0 +1,22 @@
+{
+  "hw3_commit": "5b989c9",
+  "file": "Raw_Jobs.csv",
+  "bytes": 1556363336,
+  "sha256": "6170a3db1185c844ca23e6a46f49ddaf3b7593f992d59eb537dc767b21db1a73",
+  "stats": {
+    "total_rows": 561989,
+    "selected_rows": 321,
+    "rows_with_skills": 262,
+    "duplicate_rows": 3
+  },
+  "combinations": [
+    383,
+    3674,
+    16440
+  ],
+  "salary_samples": {
+    "midpoint": 45,
+    "lower": 112
+  },
+  "salary_analysis_min_n": 3
+}

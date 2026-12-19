@@ -1,0 +1,17 @@
+{"at": "2026-12-06T21:46:54.104670+00:00", "phase": "before_stop", "offset": 8, "end": 150, "lag": 142, "written": 4, "end_to_end_lag": 146}
+{"at": "2026-12-06T21:47:05.413672+00:00", "phase": "before_stop", "offset": 19, "end": 150, "lag": 131, "written": 17, "end_to_end_lag": 133}
+{"at": "2026-12-06T21:47:16.506133+00:00", "phase": "before_stop", "offset": 30, "end": 150, "lag": 120, "written": 29, "end_to_end_lag": 121}
+{"at": "2026-12-06T21:47:27.868971+00:00", "phase": "before_stop", "offset": 41, "end": 150, "lag": 109, "written": 41, "end_to_end_lag": 109}
+{"at": "2026-12-06T21:47:38.947818+00:00", "phase": "before_stop", "offset": 52, "end": 150, "lag": 98, "written": 49, "end_to_end_lag": 101}
+{"at": "2026-12-06T21:47:50.145228+00:00", "phase": "before_stop", "offset": 63, "end": 150, "lag": 87, "written": 61, "end_to_end_lag": 89}
+{"at": "2026-12-06T21:48:01.521497+00:00", "phase": "before_stop", "offset": 74, "end": 150, "lag": 76, "written": 73, "end_to_end_lag": 77}
+{"at": "2026-12-06T21:48:03.633041+00:00", "phase": "stopped", "offset": 75, "end": 150, "lag": 75, "written": 73, "end_to_end_lag": 77}
+{"at": "2026-12-06T21:50:05.960030+00:00", "phase": "after_restart", "offset": 75, "end": 150, "lag": 75, "written": 75, "end_to_end_lag": 75}
+{"at": "2026-12-06T21:50:17.028382+00:00", "phase": "after_restart", "offset": 85, "end": 150, "lag": 65, "written": 84, "end_to_end_lag": 66}
+{"at": "2026-12-06T21:50:28.135978+00:00", "phase": "after_restart", "offset": 96, "end": 150, "lag": 54, "written": 92, "end_to_end_lag": 58}
+{"at": "2026-12-06T21:50:39.224349+00:00", "phase": "after_restart", "offset": 106, "end": 150, "lag": 44, "written": 104, "end_to_end_lag": 46}
+{"at": "2026-12-06T21:50:50.363703+00:00", "phase": "after_restart", "offset": 117, "end": 150, "lag": 33, "written": 117, "end_to_end_lag": 33}
+{"at": "2026-12-06T21:51:01.568153+00:00", "phase": "after_restart", "offset": 128, "end": 150, "lag": 22, "written": 125, "end_to_end_lag": 25}
+{"at": "2026-12-06T21:51:12.656454+00:00", "phase": "after_restart", "offset": 139, "end": 150, "lag": 11, "written": 137, "end_to_end_lag": 13}
+{"at": "2026-12-06T21:51:23.748838+00:00", "phase": "after_restart", "offset": 150, "end": 150, "lag": 0, "written": 149, "end_to_end_lag": 1}
+{"at": "2026-12-06T21:51:27.808693+00:00", "phase": "finished", "offset": 150, "end": 150, "lag": 0, "written": 150, "end_to_end_lag": 0}

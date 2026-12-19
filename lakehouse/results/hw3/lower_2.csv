@@ -1,0 +1,74 @@
+skill_1,skill_2,n,combo_median
+ios,swift,28,110000.0
+android,java,16,85000.0
+android,kotlin,16,90000.0
+git,ios,15,100000
+dart,flutter,12,60000.0
+git,swift,12,100000.0
+java,kotlin,12,75000.0
+android,git,10,60000.0
+ios,ооп,10,100000.0
+android,android sdk,9,140000
+git,ооп,9,80000
+objective-c,swift,9,100000
+swift,ооп,9,110000
+android sdk,java,8,120000.0
+android sdk,kotlin,8,120000.0
+ios,objective-c,8,115000.0
+ios,xcode,8,135000.0
+ios,мобильные приложения,8,115000.0
+dart,git,7,60000
+flutter,git,7,60000
+android,android studio,6,80000.0
+android,ios,6,70000.0
+swift,xcode,6,135000.0
+swift,мобильные приложения,6,135000.0
+android,flutter,5,80000
+android studio,kotlin,5,60000
+figma,kotlin,5,100000
+git,мобильные приложения,5,100000
+ios,solid,5,180000
+ios,удаленная работа,5,180000
+objective-c,xcode,5,130000
+xcode,мобильные приложения,5,140000
+android,dart,4,65000.0
+android,ооп,4,65000.0
+android studio,java,4,100000.0
+dart,ios,4,65000.0
+flutter,ios,4,65000.0
+flutter,rest api,4,105000.0
+git,java,4,55000.0
+git,kotlin,4,55000.0
+git,rest api,4,150000.0
+git,xcode,4,115000.0
+git,удаленная работа,4,170000.0
+ios,rest api,4,140000.0
+kotlin,ооп,4,85000.0
+objective-c,мобильные приложения,4,135000.0
+solid,swift,4,180000.0
+solid,ооп,4,180000.0
+swift,swiftui,4,130000.0
+swift,uikit,4,180000.0
+android,firebase,3,50000
+android,mvvm,3,200000
+android,rest api,3,80000
+android,sqlite,3,100000
+android sdk,android studio,3,100000
+c#,unity,3,100000
+dart,rest api,3,80000
+dart,мобильные приложения,3,50000
+flutter,мобильные приложения,3,50000
+git,objective-c,3,100000
+git,swiftui,3,180000
+ios,mvc,3,140000
+ios,swiftui,3,180000
+ios,uikit,3,180000
+ios,websocket,3,180000
+java,ооп,3,70000
+kotlin,mvvm,3,200000
+mvc,swift,3,140000
+objective-c,ооп,3,100000
+swift,websocket,3,180000
+swift,удаленная работа,3,180000
+xcode,ооп,3,100000
+ответственность,разработка технических заданий,3,110000

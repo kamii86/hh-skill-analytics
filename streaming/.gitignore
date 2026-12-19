@@ -1,0 +1,5 @@
+!schemas/vacancies.json
+!runs/*/*.log
+!runs/*/lag.jsonl
+!runs/*/selection.jsonl
+runs/*/batch.jsonl
