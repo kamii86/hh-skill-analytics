@@ -1,0 +1,81 @@
+{
+  "csv_sha256": "6170a3db1185c844ca23e6a46f49ddaf3b7593f992d59eb537dc767b21db1a73",
+  "bronze_rows": 561989,
+  "bronze_schema": "table {\n  1: №: optional string\n  2: id: optional string\n  3: title: optional string\n  4: salary: optional string\n  5: experience: optional string\n  6: job_type: optional string\n  7: description: optional string\n  8: key_skills: optional string\n  9: company: optional string\n  10: location: optional string\n  11: date_of_post: optional string\n  12: type: optional string\n}",
+  "silver_schema": "table {\n  1: source_order: optional long\n  2: vacancy_id: optional string\n  3: title: optional string\n  4: company: optional string\n  5: location: optional string\n  6: description: optional string\n  7: experience: optional string\n  8: job_type: optional string\n  9: type: optional string\n  10: published_at: optional date\n  11: skills: optional list<string>\n  12: salary_raw: optional string\n  13: salary_gross_rub: optional double\n  14: salary_net_rub: optional double\n  15: hw3_lower: optional double\n  16: hw3_midpoint: optional double\n}",
+  "silver_partition_spec": "[\n  1000: published_at_month: month(10)\n]",
+  "silver_partitions": [
+    {
+      "partition": {
+        "published_at_month": 640
+      },
+      "spec_id": 0,
+      "record_count": 53,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 57517,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-06 23:32:17.571000",
+      "last_updated_snapshot_id": 6546814901295040368
+    },
+    {
+      "partition": {
+        "published_at_month": 641
+      },
+      "spec_id": 0,
+      "record_count": 87,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 81078,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-06 23:32:17.571000",
+      "last_updated_snapshot_id": 6546814901295040368
+    },
+    {
+      "partition": {
+        "published_at_month": 638
+      },
+      "spec_id": 0,
+      "record_count": 10,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 18694,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-06 23:32:17.571000",
+      "last_updated_snapshot_id": 6546814901295040368
+    },
+    {
+      "partition": {
+        "published_at_month": 639
+      },
+      "spec_id": 0,
+      "record_count": 112,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 100936,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-06 23:32:17.571000",
+      "last_updated_snapshot_id": 6546814901295040368
+    }
+  ],
+  "quality": {
+    "segment_rows": 324,
+    "invalid_id": 0,
+    "invalid_date": 0,
+    "empty_or_invalid_skills": 60,
+    "invalid_rub_salary": 0,
+    "missing_or_unsupported_salary": 209,
+    "invalid_source_order": 0,
+    "duplicate_rows": 3,
+    "silver_rows": 262
+  },
+  "gold_rows": 20497
+}
