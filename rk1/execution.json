@@ -1,0 +1,37 @@
+{
+  "spark_version": "4.0.1",
+  "snapshot_id": 6546814901295040368,
+  "job_ids": [
+    1
+  ],
+  "stages": [
+    {
+      "Стадия": 1,
+      "Родители": [],
+      "Задач": 4,
+      "RDD scopes": "Exchange → Scan parquet  → WholeStageCodegen (1) → BatchEvalPython → WholeStageCodegen (2) → ObjectHashAggregate"
+    },
+    {
+      "Стадия": 2,
+      "Родители": [
+        1
+      ],
+      "Задач": 12,
+      "RDD scopes": "mapPartitionsInternal → ObjectHashAggregate → Exchange"
+    }
+  ],
+  "edges": [
+    [
+      1,
+      2
+    ]
+  ],
+  "pair_count": 3674,
+  "shuffle": "+- Exchange hashpartitioning(stack#18, 12), ENSURE_REQUIREMENTS, [plan_id=52]",
+  "partial_aggregate": "+- ObjectHashAggregate(keys=[stack#18], functions=[partial_count(1), partial_count(salary_net_rub#13), partial_percentile(salary_net_rub#13, 0.5, 1, 0, 0, false)])",
+  "final_aggregate": "ObjectHashAggregate(keys=[stack#18], functions=[count(1), count(salary_net_rub#13), percentile(salary_net_rub#13, 0.5, 1, 0, 0, false)])",
+  "plan_cache_lines": [],
+  "scan_lines": [
+    "+- FileScan parquet [skills#10,salary_net_rub#13] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(4 paths)[file:/var/folders/d0/9l38bfws2fq5xpyqdmh_zd5w0000gn/T/hh-rk1-iay5jzee/..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net_rub:double>"
+  ]
+}

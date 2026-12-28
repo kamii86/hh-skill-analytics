@@ -1,0 +1,13 @@
+== Physical Plan ==
+ObjectHashAggregate(keys=[stack#18], functions=[count(1), count(salary_net_rub#13), percentile(salary_net_rub#13, 0.5, 1, 0, 0, false)])
++- Exchange hashpartitioning(stack#18, 12), ENSURE_REQUIREMENTS, [plan_id=52]
+   +- ObjectHashAggregate(keys=[stack#18], functions=[partial_count(1), partial_count(salary_net_rub#13), partial_percentile(salary_net_rub#13, 0.5, 1, 0, 0, false)])
+      +- *(2) Project [stack#18, salary_net_rub#13]
+         +- *(2) Filter (size(stack#18, false) = 2)
+            +- *(2) Generate explode(pythonUDF0#39), [salary_net_rub#13], false, [stack#18]
+               +- *(2) Project [salary_net_rub#13, pythonUDF0#39]
+                  +- BatchEvalPython [skill_stacks(skills#10)#16], [pythonUDF0#39]
+                     +- *(1) ColumnarToRow
+                        +- FileScan parquet [skills#10,salary_net_rub#13] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(4 paths)[file:/var/folders/d0/9l38bfws2fq5xpyqdmh_zd5w0000gn/T/hh-rk1-iay5jzee/..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net_rub:double>
+
+
